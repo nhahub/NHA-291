@@ -1,4 +1,6 @@
 # 🤖 TutAI Chatbot
+#### Hugging Face Space Link: https://huggingface.co/spaces/AdhamHesham/TutAI
+
 
 ## Project Overview
 TutAI is a hybrid educational chatbot system designed to:
